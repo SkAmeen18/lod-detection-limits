@@ -1,0 +1,42 @@
+== 1b BIC vs AIC, pi limit, bands
+AOH 1982 bands nbins 214 [('AR10+white', 0.11, 0.0), ('AR5+white', 0.098, 2.5), ('AR7+white', 0.091, 3.2), ('AR12+white', 0.109, 3.6), ('AR15+white', 0.113, 7.6)]
+AOH 1982 nobands nbins 263 [('AR10+white', 0.108, 0.0), ('AR18+white', 0.107, 1.0), ('AR7+white', 0.089, 6.8), ('AR5+white', 0.106, 8.4)]
+AOH 1984 bands nbins 202 [('AR10+white', 0.097, 0.0), ('AR5+white', 0.082, 3.2), ('AR7+white', 0.095, 3.7), ('AR12+white', 0.096, 4.8), ('AR15+white', 0.1, 8.1)]
+AOH 1984 nobands nbins 251 [('AR12+white', 0.101, 0.0), ('AR10+white', 0.073, 5.4), ('AR15+white', 0.092, 7.6), ('AR18+white', 0.094, 7.9)]
+AOH 1990 bands nbins 177 [('AR10+white', 0.046, 0.0), ('plateau', 0.042, 3.2), ('GGM', 0.057, 3.9), ('AR15+white', 0.047, 7.9), ('AR3+white', 0.044, 8.4), ('ARFIMA(2,d,0)+white', 0.054, 9.7)]
+AOH 1990 nobands nbins 215 [('AR12+white', 0.046, 0.0), ('AR10+white', 0.048, 0.5)]
+AAM 1976 bands nbins 239 [('plateau', 0.131, 0.0), ('AR2+white', 0.122, 0.4), ('GGM', 0.159, 1.3), ('AR5+white', 0.133, 4.6), ('ARFIMA(2,d,0)+white', 0.125, 4.9), ('AR3+white', 0.122, 5.8), ('AR7+white', 0.122, 8.6)]
+AAM 1976 nobands nbins 299 [('AR18+white', 0.133, 0.0), ('AR5+white', 0.134, 0.0), ('AR15+white', 0.134, 0.1), ('AR12+white', 0.114, 8.3), ('AR7+white', 0.134, 9.0)]
+AAM 1984 bands nbins 202 [('plateau', 0.084, 0.0), ('GGM', 0.102, 0.3), ('AR3+white', 0.095, 4.8), ('ARFIMA(2,d,0)+white', 0.094, 5.7), ('AR2+white', 0.077, 6.7), ('AR7+white', 0.095, 8.7), ('AR5+white', 0.092, 8.9)]
+AAM 1984 nobands nbins 251 [('AR5+white', 0.102, 0.0), ('GGM', 0.099, 6.2), ('plateau', 0.083, 6.2), ('AR7+white', 0.097, 9.6)]
+AAM 1990 bands nbins 177 [('plateau', 0.045, 0.0), ('GGM', 0.071, 2.7), ('AR3+white', 0.048, 5.6), ('ARFIMA(2,d,0)+white', 0.051, 8.4), ('AR5+white', 0.048, 8.9)]
+AAM 1990 nobands nbins 215 [('AR5+white', 0.051, 0.0), ('plateau', 0.045, 0.5), ('GGM', 0.072, 3.3), ('AR10+white', 0.044, 6.3), ('AR3+white', 0.048, 6.4), ('AR7+white', 0.047, 6.8), ('ARFIMA(2,d,0)+white', 0.051, 8.9)]
+== 1a low-frequency-only fits (<0.95 cpy)
+LOD_residual_AOH_ms 1982 bins 39 {'plateau': (0.0902, 0.1223), 'GGM': (0.0996, 0.1745)} (LF-only, full band)
+LOD_residual_AOH_ms 1984 bins 37 {'plateau': (0.0778, 0.0804), 'GGM': (0.0875, 0.0914)} (LF-only, full band)
+LOD_residual_AOH_ms 1990 bins 32 {'plateau': (0.0413, 0.0418), 'GGM': (0.057, 0.0567)} (LF-only, full band)
+AO 1982 bins 39 {'plateau': (0.0912, 0.1106), 'GGM': (0.1104, 0.1478)} (LF-only, full band)
+AO 1984 bins 37 {'plateau': (0.0794, 0.0901), 'GGM': (0.1013, 0.1159)} (LF-only, full band)
+AO 1990 bins 32 {'plateau': (0.0447, 0.0463), 'GGM': (0.0725, 0.0688)} (LF-only, full band)
+LOD_residual_ms 1982 bins 39 {'plateau': (0.0914, 0.0986), 'GGM': (0.1103, 0.1188)} (LF-only, full band)
+LOD_residual_ms 1984 bins 37 {'plateau': (0.0796, 0.0838), 'GGM': (0.101, 0.1018)} (LF-only, full band)
+LOD_residual_ms 1990 bins 32 {'plateau': (0.0445, 0.0449), 'GGM': (0.0718, 0.0709)} (LF-only, full band)
+== 4 bias-adjusted: lowest log-pivot lower bound 0.019592338087911786 ['nobands', 'AOH', np.int64(1990), 'AR18+white']
+ pivot lo below .0133: 0  below .0113 0  bias-corrected limit range best AOH bands [0.046, 0.15]
+== 5 test with estimated spectrum
+1984 GGM sd(b)/true 1.00 reject at 1.96: 0.072 critical t for 5%: 2.16 L80 size-corrected 0.101 vs 0.091 median se/true 0.90
+1984 plateau sd(b)/true 1.01 reject at 1.96: 0.088 critical t for 5%: 2.33 L80 size-corrected 0.092 vs 0.080 median se/true 0.87
+1990 GGM sd(b)/true 1.00 reject at 1.96: 0.053 critical t for 5%: 1.96 L80 size-corrected 0.063 vs 0.057 median se/true 1.01
+1990 plateau sd(b)/true 1.00 reject at 1.96: 0.070 critical t for 5%: 2.11 L80 size-corrected 0.045 vs 0.042 median se/true 0.93
+== taper: thinned bins, and size of the KS test
+1982 plateau all bins 0.1223 every 2nd [0.1068, 0.5131] every 3rd [0.0978, 0.0875, 0.5402]
+1982 GGM all bins 0.1745 every 2nd [0.1311, 0.4783] every 3rd [0.1097, 0.1026, 0.5014]
+1984 plateau all bins 0.0804 every 2nd [0.092, 0.0757] every 3rd [0.0788, 0.3965, 0.0662]
+1984 GGM all bins 0.0914 every 2nd [0.1108, 0.0915] every 3rd [0.083, 0.3762, 0.0874]
+1990 plateau all bins 0.0418 every 2nd [0.0294, 0.061] every 3rd [0.0383, 0.3651, 0.0325]
+1990 GGM all bins 0.0567 every 2nd [0.0452, 0.0814] every 3rd [0.0618, 0.3449, 0.0482]
+KS p<0.05 when the model is true: {(1984, 'GGM'): 0.008, (1984, 'plateau'): 0.015, (1990, 'GGM'): 0.015, (1990, 'plateau'): 0.015} 5th percentile of p {(1984, 'GGM'): 0.114, (1984, 'plateau'): 0.105, (1990, 'GGM'): 0.141, (1990, 'plateau'): 0.154}
+adequate fits 110 KS p quantiles [0.052, 0.105, 0.188]
+best-supported KS min 0.063 21
+KS threshold 0.05 accepted fits 442 smallest limit 0.0351 best AOH, bands excluded 11 0.041-0.113
+KS threshold 0.15 accepted fits 367 smallest limit 0.0351 best AOH, bands excluded 9 0.044-0.113

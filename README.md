@@ -28,7 +28,8 @@ Python 3 with the packages in `requirements.txt`. The long runs were made on Kag
   The merged table is also in `results/bootstrap_33_fits.csv`.
 - Figures and smaller checks: `cd figures_and_checks`, then run any of
   `figs.py` (Figures 1-3), `ice_prediction.py` (Section 2.1), `checks.py` (Section 4.2, Table 2, Figure 3 numbers),
-  `peak_search.py` and `hydrology_check.py` (Section 4.5), `detection_conditions.py` (Section 5.1, Table S2).
+  `peak_search.py` and `hydrology_check.py` (Section 4.5), `detection_conditions.py` (Section 5.1, Table S2),
+  `assumption_checks.py` (Section 4.7, Table 5; two to three minutes).
   Saved output is in the matching `*_output.txt`. `hydrology_check.py` takes a few minutes.
   `peak_search.py` was rewritten for this folder, because the original script was not kept; the result is the same:
   no significant line.
@@ -49,6 +50,9 @@ Please cite the original providers if you use the data.
 - Atmospheric, oceanic and hydrological angular momentum: ESMGFZ, GFZ Potsdam (Dobslaw and Dill 2018, https://doi.org/10.1016/j.asr.2017.11.044). `dataset.csv` holds monthly values derived from these products.
 - Greenland and Antarctic mass: JPL GRACE and GRACE-FO mascons, PO.DAAC (RL06.1Mv03 in `dataset.csv`, https://doi.org/10.5067/TEMSC-3JC63; RL06.3Mv04 in `data/mascon_check/`, https://doi.org/10.5067/TEMSC-3JC634).
 - CO2: NOAA Global Monitoring Laboratory. Temperature: NASA GISS GISTEMP. Neither is used in this paper.
+
+## Archive
+https://doi.org/10.5281/zenodo.25863495 (always points to the latest version).
 
 ## Earlier version
 Preprint: https://doi.org/10.21203/rs.3.rs-11738080/v1
