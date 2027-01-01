@@ -1,0 +1,6 @@
+AAM from 1976: largest peak 4.72 cycles/yr, 5.5x background, search-wide p = 0.603
+AAM from 1984: largest peak 4.69 cycles/yr, 5.2x background, search-wide p = 0.600
+AAM from 1990: largest peak 4.28 cycles/yr, 5.3x background, search-wide p = 0.503
+AOH from 1982: largest peak 4.25 cycles/yr, 5.6x background, search-wide p = 0.512
+AOH from 1984: largest peak 4.40 cycles/yr, 4.9x background, search-wide p = 0.681
+AOH from 1990: largest peak 2.86 cycles/yr, 4.9x background, search-wide p = 0.611

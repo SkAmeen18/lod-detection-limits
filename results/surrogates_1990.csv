@@ -1,0 +1,2 @@
+start,real_gain,real_at_limit,real_aic_ar15,n_surrogates,failed,surrogates_at_limit,median_gain,gain_95pct,max_gain,surrogates_gain_ge_real,p,median_ladders_near_best,share_only_1_ladder,gain_95pct_6ladders
+1990,37.234317063983326,True,-2247.62147762514,100,0,95,-5.361830706274532,4.36909891198372,18.88454013762293,0,0.009900990099009901,6.0,0.24,4.36909891198372

@@ -1,0 +1,11 @@
+1982 AR10+white remove 0.924 years 166
+1982 AR12+white remove 0.923 years 162
+1982 AR15+white remove 0.926 years 186
+1982 AR18+white remove 0.922 years 154
+1984 AR10+white remove 0.914 years 154
+1984 AR12+white remove 0.913 years 148
+1984 AR15+white remove 0.916 years 170
+1990 AR10+white remove 0.819 years 78
+1990 AR15+white remove 0.823 years 80
+1990 AR18+white remove 0.810 years 74
+1990 AR24+white remove 0.798 years 68

@@ -1,0 +1,121 @@
+design,months,phi,estimator,false_rejection,mean_se_over_true_sd,mean_phi_hat
+GRACE months (gapped),248,0.9,"control: exact s.e., true phi, true noise level",0.045,1.0104726029576627,0.8748352345789584
+GRACE months (gapped),248,0.9,"exact s.e., true phi, estimated noise level",0.04575,1.0045874523219283,0.8748352345789584
+GRACE months (gapped),248,0.9,"exact s.e., estimated phi (paper)",0.11675,0.8672572671620037,0.8748352345789584
+GRACE months (gapped),248,0.9,"simple inflation factor, true phi",0.05325,1.001770172217082,0.8748352345789584
+GRACE months (gapped),248,0.9,"simple inflation factor, estimated phi (paper)",0.09275,0.9304218356113869,0.8748352345789584
+GRACE months (gapped),248,0.9,"GLS, estimated phi (paper)",0.106,0.8868550199418687,0.8748352345789584
+GRACE months (gapped),248,0.9,"GLS, true phi",0.04825,1.001935264448435,0.8748352345789584
+GRACE months (gapped),248,0.9,"block bootstrap, 60 months (paper)",0.27725,0.6106158379536045,0.8748352345789584
+GRACE months (gapped),248,0.97,"control: exact s.e., true phi, true noise level",0.0545,0.9926292193257751,0.9428202105761888
+GRACE months (gapped),248,0.97,"exact s.e., true phi, estimated noise level",0.055,0.9940694371260009,0.9428202105761888
+GRACE months (gapped),248,0.97,"exact s.e., estimated phi (paper)",0.23025,0.6723360956054307,0.9428202105761888
+GRACE months (gapped),248,0.97,"simple inflation factor, true phi",0.0715,0.9718696591479294,0.9428202105761888
+GRACE months (gapped),248,0.97,"simple inflation factor, estimated phi (paper)",0.17975,0.7867046412999555,0.9428202105761888
+GRACE months (gapped),248,0.97,"GLS, estimated phi (paper)",0.204,0.7056432947488418,0.9428202105761888
+GRACE months (gapped),248,0.97,"GLS, true phi",0.0545,0.9894495681166612,0.9428202105761888
+GRACE months (gapped),248,0.97,"block bootstrap, 60 months (paper)",0.3875,0.4579730047550302,0.9428202105761888
+GRACE months (gapped),248,0.99,"control: exact s.e., true phi, true noise level",0.053,0.9963292062495052,0.9576887302647714
+GRACE months (gapped),248,0.99,"exact s.e., true phi, estimated noise level",0.05375,1.003737185983442,0.9576887302647714
+GRACE months (gapped),248,0.99,"exact s.e., estimated phi (paper)",0.391,0.4642559880727997,0.9576887302647714
+GRACE months (gapped),248,0.99,"simple inflation factor, true phi",0.06225,1.0444253043347722,0.9576887302647714
+GRACE months (gapped),248,0.99,"simple inflation factor, estimated phi (paper)",0.311,0.600083259697049,0.9576887302647714
+GRACE months (gapped),248,0.99,"GLS, estimated phi (paper)",0.35475,0.5042400298060389,0.9576887302647714
+GRACE months (gapped),248,0.99,"GLS, true phi",0.05225,0.9936542262695908,0.9576887302647714
+GRACE months (gapped),248,0.99,"block bootstrap, 60 months (paper)",0.54725,0.31227590956077356,0.9576887302647714
+"120 months, no gaps",120,0.9,"control: exact s.e., true phi, true noise level",0.052,0.9891677084640992,0.8472947414046673
+"120 months, no gaps",120,0.9,"exact s.e., true phi, estimated noise level",0.05725,0.9685851552210969,0.8472947414046673
+"120 months, no gaps",120,0.9,"exact s.e., estimated phi (paper)",0.19,0.7360025708865328,0.8472947414046673
+"120 months, no gaps",120,0.9,"simple inflation factor, true phi",0.0735,0.9640827077735805,0.8472947414046673
+"120 months, no gaps",120,0.9,"simple inflation factor, estimated phi (paper)",0.15475,0.837121483536508,0.8472947414046673
+"120 months, no gaps",120,0.9,"GLS, estimated phi (paper)",0.1675,0.7710345929557558,0.8472947414046673
+"120 months, no gaps",120,0.9,"GLS, true phi",0.05375,0.9923440335601047,0.8472947414046673
+"120 months, no gaps",120,0.9,"block bootstrap, 60 months (paper)",0.429,0.4303504429034171,0.8472947414046673
+"120 months, no gaps",120,0.97,"control: exact s.e., true phi, true noise level",0.05425,0.9878625131477878,0.9042387338192908
+"120 months, no gaps",120,0.97,"exact s.e., true phi, estimated noise level",0.0575,0.9704212203493957,0.9042387338192908
+"120 months, no gaps",120,0.97,"exact s.e., estimated phi (paper)",0.35925,0.5069759677379756,0.9042387338192908
+"120 months, no gaps",120,0.97,"simple inflation factor, true phi",0.0735,1.0002325720674996,0.9042387338192908
+"120 months, no gaps",120,0.97,"simple inflation factor, estimated phi (paper)",0.28225,0.6560301127637699,0.9042387338192908
+"120 months, no gaps",120,0.97,"GLS, estimated phi (paper)",0.31925,0.5477617473233994,0.9042387338192908
+"120 months, no gaps",120,0.97,"GLS, true phi",0.0525,0.9960814610796659,0.9042387338192908
+"120 months, no gaps",120,0.97,"block bootstrap, 60 months (paper)",0.59,0.28919425603110277,0.9042387338192908
+"120 months, no gaps",120,0.99,"control: exact s.e., true phi, true noise level",0.04925,1.0034974481669403,0.9143284709260758
+"120 months, no gaps",120,0.99,"exact s.e., true phi, estimated noise level",0.0525,0.9878509245725878,0.9143284709260758
+"120 months, no gaps",120,0.99,"exact s.e., estimated phi (paper)",0.484,0.38901880577162795,0.9143284709260758
+"120 months, no gaps",120,0.99,"simple inflation factor, true phi",0.02375,1.287071497874877,0.9143284709260758
+"120 months, no gaps",120,0.99,"simple inflation factor, estimated phi (paper)",0.38375,0.537760930892767,0.9143284709260758
+"120 months, no gaps",120,0.99,"GLS, estimated phi (paper)",0.455,0.41127682058466714,0.9143284709260758
+"120 months, no gaps",120,0.99,"GLS, true phi",0.05275,1.0022051162346985,0.9143284709260758
+"120 months, no gaps",120,0.99,"block bootstrap, 60 months (paper)",0.6835,0.22262478710259082,0.9143284709260758
+"285 months, no gaps",285,0.9,"control: exact s.e., true phi, true noise level",0.048,1.0014078793373815,0.8790010675248057
+"285 months, no gaps",285,0.9,"exact s.e., true phi, estimated noise level",0.04975,0.9927909981989521,0.8790010675248057
+"285 months, no gaps",285,0.9,"exact s.e., estimated phi (paper)",0.105,0.8781117060058947,0.8790010675248057
+"285 months, no gaps",285,0.9,"simple inflation factor, true phi",0.0585,0.9857112977903169,0.8790010675248057
+"285 months, no gaps",285,0.9,"simple inflation factor, estimated phi (paper)",0.09125,0.9291848638440078,0.8790010675248057
+"285 months, no gaps",285,0.9,"GLS, estimated phi (paper)",0.104,0.8914200318190242,0.8790010675248057
+"285 months, no gaps",285,0.9,"GLS, true phi",0.049,1.0055228390410957,0.8790010675248057
+"285 months, no gaps",285,0.9,"block bootstrap, 60 months (paper)",0.21225,0.6947271491697512,0.8790010675248057
+"285 months, no gaps",285,0.97,"control: exact s.e., true phi, true noise level",0.052,0.9913635856322827,0.9452594207331542
+"285 months, no gaps",285,0.97,"exact s.e., true phi, estimated noise level",0.05625,0.9826078139897729,0.9452594207331542
+"285 months, no gaps",285,0.97,"exact s.e., estimated phi (paper)",0.2305,0.6797790110768561,0.9452594207331542
+"285 months, no gaps",285,0.97,"simple inflation factor, true phi",0.079,0.9575060726880265,0.9452594207331542
+"285 months, no gaps",285,0.97,"simple inflation factor, estimated phi (paper)",0.18775,0.7894762727079699,0.9452594207331542
+"285 months, no gaps",285,0.97,"GLS, estimated phi (paper)",0.20425,0.7027804623843864,0.9452594207331542
+"285 months, no gaps",285,0.97,"GLS, true phi",0.0515,0.9883431555846168,0.9452594207331542
+"285 months, no gaps",285,0.97,"block bootstrap, 60 months (paper)",0.34425,0.50881255263151,0.9452594207331542
+"285 months, no gaps",285,0.99,"control: exact s.e., true phi, true noise level",0.04775,0.9979077442197369,0.9605625959906485
+"285 months, no gaps",285,0.99,"exact s.e., true phi, estimated noise level",0.052,0.9905090509946713,0.9605625959906485
+"285 months, no gaps",285,0.99,"exact s.e., estimated phi (paper)",0.38675,0.4779659338501777,0.9605625959906485
+"285 months, no gaps",285,0.99,"simple inflation factor, true phi",0.06325,1.0330317330876084,0.9605625959906485
+"285 months, no gaps",285,0.99,"simple inflation factor, estimated phi (paper)",0.30625,0.6164928744583597,0.9605625959906485
+"285 months, no gaps",285,0.99,"GLS, estimated phi (paper)",0.36275,0.5004087914643229,0.9605625959906485
+"285 months, no gaps",285,0.99,"GLS, true phi",0.05025,0.9844117893553589,0.9605625959906485
+"285 months, no gaps",285,0.99,"block bootstrap, 60 months (paper)",0.51,0.3427139811246806,0.9605625959906485
+"600 months, no gaps",600,0.9,"control: exact s.e., true phi, true noise level",0.056,0.9743742284204506,0.8905209866405589
+"600 months, no gaps",600,0.9,"exact s.e., true phi, estimated noise level",0.0585,0.9699865441085139,0.8905209866405589
+"600 months, no gaps",600,0.9,"exact s.e., estimated phi (paper)",0.0855,0.9148422188326879,0.8905209866405589
+"600 months, no gaps",600,0.9,"simple inflation factor, true phi",0.06025,0.9658824503303273,0.8905209866405589
+"600 months, no gaps",600,0.9,"simple inflation factor, estimated phi (paper)",0.078,0.9389847973804198,0.8905209866405589
+"600 months, no gaps",600,0.9,"GLS, estimated phi (paper)",0.08475,0.9225774701343683,0.8905209866405589
+"600 months, no gaps",600,0.9,"GLS, true phi",0.05425,0.9790371014273017,0.8905209866405589
+"600 months, no gaps",600,0.9,"block bootstrap, 60 months (paper)",0.149,0.7852761259501407,0.8905209866405589
+"600 months, no gaps",600,0.97,"control: exact s.e., true phi, true noise level",0.05375,0.9919145876499535,0.9594832776993539
+"600 months, no gaps",600,0.97,"exact s.e., true phi, estimated noise level",0.05475,0.9885794888702373,0.9594832776993539
+"600 months, no gaps",600,0.97,"exact s.e., estimated phi (paper)",0.1495,0.8252099282915029,0.9594832776993539
+"600 months, no gaps",600,0.97,"simple inflation factor, true phi",0.06875,0.9691609270265482,0.9594832776993539
+"600 months, no gaps",600,0.97,"simple inflation factor, estimated phi (paper)",0.1315,0.8855666031378873,0.9594832776993539
+"600 months, no gaps",600,0.97,"GLS, estimated phi (paper)",0.14375,0.8233151093966508,0.9594832776993539
+"600 months, no gaps",600,0.97,"GLS, true phi",0.051,0.9888692924920536,0.9594832776993539
+"600 months, no gaps",600,0.97,"block bootstrap, 60 months (paper)",0.2525,0.6254226895158829,0.9594832776993539
+"600 months, no gaps",600,0.99,"control: exact s.e., true phi, true noise level",0.049,0.999713153453375,0.9770274400826354
+"600 months, no gaps",600,0.99,"exact s.e., true phi, estimated noise level",0.0495,0.9960688554220195,0.9770274400826354
+"600 months, no gaps",600,0.99,"exact s.e., estimated phi (paper)",0.28375,0.5939686080540885,0.9770274400826354
+"600 months, no gaps",600,0.99,"simple inflation factor, true phi",0.08025,0.9596880411928244,0.9770274400826354
+"600 months, no gaps",600,0.99,"simple inflation factor, estimated phi (paper)",0.23425,0.7105151435530415,0.9770274400826354
+"600 months, no gaps",600,0.99,"GLS, estimated phi (paper)",0.26325,0.6245480370404921,0.9770274400826354
+"600 months, no gaps",600,0.99,"GLS, true phi",0.0495,0.9896680276524544,0.9770274400826354
+"600 months, no gaps",600,0.99,"block bootstrap, 60 months (paper)",0.4305,0.40848479306638663,0.9770274400826354
+"1200 months, no gaps",1200,0.9,"control: exact s.e., true phi, true noise level",0.0415,1.037109234240575,0.8955157369717484
+"1200 months, no gaps",1200,0.9,"exact s.e., true phi, estimated noise level",0.0445,1.0346812593452506,0.8955157369717484
+"1200 months, no gaps",1200,0.9,"exact s.e., estimated phi (paper)",0.05575,1.007716836523168,0.8955157369717484
+"1200 months, no gaps",1200,0.9,"simple inflation factor, true phi",0.04625,1.03324517770833,0.8955157369717484
+"1200 months, no gaps",1200,0.9,"simple inflation factor, estimated phi (paper)",0.05375,1.0200676222751337,0.8955157369717484
+"1200 months, no gaps",1200,0.9,"GLS, estimated phi (paper)",0.056,1.0038876161419525,0.8955157369717484
+"1200 months, no gaps",1200,0.9,"GLS, true phi",0.04425,1.0329259778696158,0.8955157369717484
+"1200 months, no gaps",1200,0.9,"block bootstrap, 60 months (paper)",0.0945,0.8885053548203486,0.8955157369717484
+"1200 months, no gaps",1200,0.97,"control: exact s.e., true phi, true noise level",0.0545,0.9881362133148943,0.9648087628256782
+"1200 months, no gaps",1200,0.97,"exact s.e., true phi, estimated noise level",0.05525,0.9858759094265366,0.9648087628256782
+"1200 months, no gaps",1200,0.97,"exact s.e., estimated phi (paper)",0.10175,0.9011895402252567,0.9648087628256782
+"1200 months, no gaps",1200,0.97,"simple inflation factor, true phi",0.06125,0.9710937919274604,0.9648087628256782
+"1200 months, no gaps",1200,0.97,"simple inflation factor, estimated phi (paper)",0.0935,0.9251158508648809,0.9648087628256782
+"1200 months, no gaps",1200,0.97,"GLS, estimated phi (paper)",0.10375,0.8895116101605809,0.9648087628256782
+"1200 months, no gaps",1200,0.97,"GLS, true phi",0.0535,0.9842638240642405,0.9648087628256782
+"1200 months, no gaps",1200,0.97,"block bootstrap, 60 months (paper)",0.20175,0.6698973270301345,0.9648087628256782
+"1200 months, no gaps",1200,0.99,"control: exact s.e., true phi, true noise level",0.0555,0.9930015487012454,0.9841164420512244
+"1200 months, no gaps",1200,0.99,"exact s.e., true phi, estimated noise level",0.056,0.9911173876686418,0.9841164420512244
+"1200 months, no gaps",1200,0.99,"exact s.e., estimated phi (paper)",0.18,0.717968089007169,0.9841164420512244
+"1200 months, no gaps",1200,0.99,"simple inflation factor, true phi",0.071,0.9595912864934699,0.9841164420512244
+"1200 months, no gaps",1200,0.99,"simple inflation factor, estimated phi (paper)",0.14775,0.8116455009484115,0.9841164420512244
+"1200 months, no gaps",1200,0.99,"GLS, estimated phi (paper)",0.172,0.7661908257410597,0.9841164420512244
+"1200 months, no gaps",1200,0.99,"GLS, true phi",0.05375,0.9932479450152562,0.9841164420512244
+"1200 months, no gaps",1200,0.99,"block bootstrap, 60 months (paper)",0.391,0.44783883423739423,0.9841164420512244

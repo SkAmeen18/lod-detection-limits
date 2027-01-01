@@ -1,0 +1,1 @@
+248 months; predicted trend 0.0085 ms/yr, 95% range 0.0066 to 0.0106; rigid Earth 0.0113
